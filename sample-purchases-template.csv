@@ -1,0 +1,6 @@
+supplier_name,item_name,quantity,unit_price,notes,purchase_date
+Dell Inc,Laptop Dell XPS 13,5,1150.00,Bulk purchase for office,2024-01-15
+Logitech,Wireless Mouse,20,32.50,Monthly stock replenishment,2024-01-15
+Seagate,Hard Drive 1TB,10,85.00,Storage upgrade project,2024-01-16
+Herman Miller,Office Chair,3,280.00,New employee setup,2024-01-16
+Generic,USB Cable,30,11.50,Replacement cables,2024-01-17

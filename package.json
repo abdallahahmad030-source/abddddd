@@ -1,0 +1,45 @@
+{
+  "name": "inventory-management-system",
+  "version": "1.0.0",
+  "description": "Inventory Management Web Application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-client": "cd client && npm install",
+    "setup": "npm install && cd client && npm install && cd ..",
+    "heroku-postbuild": "cd client && npm install && npm run build",
+    "pyserver": "c:\\abdallah\\مشروع\\.venv\\Scripts\\uvicorn.exe app:app --reload --port 5000",
+    "pydev": "concurrently \"npm run pyserver\" \"npm run client\""
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.2.0",
+    "express": "^4.18.2",
+    "multer": "^2.0.2",
+    "sqlite3": "^5.1.6",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "inventory",
+    "management",
+    "react",
+    "nodejs",
+    "sqlite",
+    "bootstrap"
+  ],
+  "author": "Abdallah",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}

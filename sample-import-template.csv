@@ -1,0 +1,6 @@
+name,category,quantity,price,supplier,location,description,serial_number,expiry_date,batch_number,min_stock_level
+Laptop Dell XPS 13,Equipment,10,1200.50,Dell Inc,Warehouse A,High-performance laptop,DL123456,2025-12-31,BATCH001,5
+Wireless Mouse,Accessories,25,35.99,Logitech,Warehouse B,Ergonomic wireless mouse,LG789012,,BATCH002,10
+Hard Drive 1TB,Spare Parts,15,89.99,Seagate,Storage Room,External hard drive,SG345678,2026-06-30,BATCH003,8
+Office Chair,Equipment,8,299.99,Herman Miller,Office Floor,Ergonomic office chair,HM901234,,BATCH004,3
+USB Cable,Accessories,50,12.99,Generic,Warehouse C,USB-C to USB-A cable,GN567890,,BATCH005,20
